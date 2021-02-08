@@ -111,7 +111,7 @@ adduct('C1H4', mode = '-') # case insensitive
 adduct('C1H4', mode = '+') # case insensitive
 ```
 
-### 10. Search m/z in HMDB datavase
+### 10. Search m/z in HMDB database
 
 ```r
 what(1034.556, mode = "+", ppm = 3) # single m/z value
@@ -166,7 +166,10 @@ mySeq <- c(1:27)
 viewTIC(dat, Group = myGroup, Batch = myBatch, resultBy = "Batch")
 ```
 
-## 8. Normalization
+## 8. View volcano plot
+
+
+## 9. Normalization
 
 Normalization methods include: (1) LBME: linear baseline normalization based on mean values; (2) LBMD: linear baseline normalization based on median values; (3) PQN: probabilistic quotient normalization; (4) QT: quantile normalization; (5) TIC: total ion current normalization.
 

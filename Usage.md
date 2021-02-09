@@ -1,4 +1,4 @@
-## 1. Small tools
+## 1. Mass Spectrometry Widgets
 -----------------------
 
 ### 1. Check element isotopes
